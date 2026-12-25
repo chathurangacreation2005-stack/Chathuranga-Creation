@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chathuranga Creation | Graphic Design Studio & POS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #090d16; color: #f8fafc; }
+    .glass { background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(14px); border: 1px solid rgba(255, 255, 255, 0.08); }
+    .gold-grad { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @media print {
+      body * { visibility: hidden !important; }
+      #printableInvoiceArea, #printableInvoiceArea * { visibility: visible !important; }
+      #printableInvoiceArea {
+        position: fixed !important; left: 0 !important; top: 0 !important; width: 100% !important;
+        background: #ffffff !important; color: #0f172a !important; padding: 20px !important; box-shadow: none !important;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- TOP NAVIGATION -->
+  <nav class="sticky top-0 z-40 glass border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3 cursor-pointer" onclick="switchView('public')">
+        <div>
+          <span class="font-bold text-base tracking-tight text-white block leading-none">Chathuranga Creation</span>
+          <span class="text-[10px] tracking-widest text-amber-400 uppercase font-semibold">Elevate Your Brand</span>
+        </div>
+      </div>
+
+      <div id="publicNavLinks" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#home" class="hover:text-amber-400 transition">Home</a>
+        <a href="#about" class="hover:text-amber-400 transition">About Us</a>
+        <a href="#portfolio" class="hover:text-amber-400 transition">Portfolio</a>
+        <a href="#packages" class="hover:text-amber-400 transition">Price List</a>
+        <a href="#terms" class="hover:text-amber-400 transition">Terms & Payment</a>
+        <a href="#reviews" class="hover:text-amber-400 transition">Reviews</a>
+        <a href="#order" class="hover:text-amber-400 transition">Order Now</a>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <div class="hidden sm:flex items-center gap-1.5 mr-1">
+          <a href="https://www.facebook.com/share/151PpRnr6cv/" target="_blank" rel="noopener noreferrer" title="Facebook" class="w-8 h-8 rounded-lg glass hover:border-amber-500/50 text-slate-300 hover:text-amber-400 flex items-center justify-center transition">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/chathuranga_creation?jplx=MThwaXpzbGk1YW9xdg==" target="_blank" rel="noopener noreferrer" title="Instagram" class="w-8 h-8 rounded-lg glass hover:border-amber-500/50 text-slate-300 hover:text-amber-400 flex items-center justify-center transition">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@chathuranga_creation" target="_blank" rel="noopener noreferrer" title="TikTok" class="w-8 h-8 rounded-lg glass hover:border-amber-500/50 text-slate-300 hover:text-amber-400 flex items-center justify-center transition">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          </a>
+        </div>
+        <button id="toggleModeBtn" onclick="handleAdminButtonClick()" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm transition shadow-lg shadow-amber-500/20 flex items-center gap-2">
+          <span>Admin POS</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CLOUD STATUS TOAST -->
+  <div id="toastBanner" class="fixed top-20 right-4 z-50 hidden max-w-sm px-4 py-3 rounded-xl shadow-2xl text-sm font-medium border transition-all"></div>
+
+  <!-- ========================================================= -->
+  <!-- 1. PUBLIC PORTFOLIO & CLIENT INTERFACE                    -->
+  <!-- ========================================================= -->
+  <main id="publicView">
+    <!-- HERO SECTION -->
+    <section id="home" class="relative overflow-hidden py-20 sm:py-28 px-4">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.14),transparent_50%)] pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto text-center relative z-10">
+        <div>
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-semibold mb-6">
+            ✨ 3+ Years Experience • Standard Delivery Time: 24 Hours
+          </span>
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-tight">
+          Elevate Your Brand With <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">Impactful Graphic Design</span>
+        </h1>
+        <p class="mt-6 text-slate-400 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          From Tuition Posts, Tute Covers & Social Media Creatives to Brochures, Menus, Labels & Packaging Designs — crafted with precision by <strong class="text-slate-200">Chathuranga Creation</strong>.
+        </p>
+        <div class="mt-9 flex flex-wrap justify-center gap-4">
+          <a href="#portfolio" class="px-7 py-3.5 rounded-xl gold-grad text-slate-950 font-bold text-sm shadow-xl shadow-amber-500/20 hover:opacity-95 transition">Explore Portfolio</a>
+          <a href="#packages" class="px-7 py-3.5 rounded-xl glass text-white font-semibold text-sm hover:border-amber-500/50 transition">View Price List</a>
+        </div>
+
+        <!-- SOCIAL MEDIA FOLLOW BAR -->
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+          <a href="https://www.facebook.com/share/151PpRnr6cv/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl glass hover:border-amber-500/50 text-slate-200 hover:text-amber-400 text-xs font-bold flex items-center gap-2 transition">
+            <svg class="w-4 h-4 fill-current text-blue-400" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.instagram.com/chathuranga_creation?jplx=MThwaXpzbGk1YW9xdg==" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl glass hover:border-amber-500/50 text-slate-200 hover:text-amber-400 text-xs font-bold flex items-center gap-2 transition">
+            <svg class="w-4 h-4 fill-current text-pink-400" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.tiktok.com/@chathuranga_creation" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl glass hover:border-amber-500/50 text-slate-200 hover:text-amber-400 text-xs font-bold flex items-center gap-2 transition">
+            <svg class="w-4 h-4 fill-current text-cyan-400" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about" class="py-16 px-4 border-t border-slate-800/60 bg-slate-900/30">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">About Chathuranga Creation</span>
+          <h2 class="text-3xl font-extrabold text-white mt-2">3+ Years of Visual Storytelling & 24-Hour Delivery</h2>
+          <p class="text-slate-400 mt-4 leading-relaxed text-sm sm:text-base">
+            We specialize in delivering modern visual identities, tuition & educational graphics, promotional flyers, social media campaigns, and commercial print-ready packaging artwork. Every project is engineered with strict color accuracy (CMYK/RGB) and crisp typography.
+          </p>
+          <div class="grid grid-cols-3 gap-4 mt-8">
+            <div class="glass p-4 rounded-2xl text-center">
+              <div class="text-2xl font-extrabold text-amber-400">3+</div>
+              <div class="text-xs text-slate-400 mt-1">Years Experience</div>
+            </div>
+            <div class="glass p-4 rounded-2xl text-center">
+              <div class="text-2xl font-extrabold text-amber-400">24 Hrs</div>
+              <div class="text-xs text-slate-400 mt-1">Fast Delivery</div>
+            </div>
+            <div class="glass p-4 rounded-2xl text-center">
+              <div class="text-2xl font-extrabold text-amber-400">2 - 3</div>
+              <div class="text-xs text-slate-400 mt-1">Free Revisions</div>
+            </div>
+          </div>
+        </div>
+        <div class="glass p-6 sm:p-8 rounded-3xl space-y-4">
+          <h3 class="text-lg font-bold text-white">Core Studio Specialties</h3>
+          <div class="space-y-3 text-sm text-slate-300">
+            <div class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold">01.</span>
+              <div><strong class="text-white">Education & Tuition Graphics:</strong> Eye-catching Tuition Posts, Class Flyers, and custom Tute Cover Designs.</div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold">02.</span>
+              <div><strong class="text-white">Social Media & Event Promotions:</strong> High-converting Social Media Posts, Posters, Banners, and Invitation Designs.</div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold">03.</span>
+              <div><strong class="text-white">Commercial Print & Packaging:</strong> Multi-fold Brochures, Restaurant Menus, Product Labels, and Packaging Artwork.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO GALLERY (HORIZONTAL CATEGORY BAR + CLEAN HORIZONTAL GRID) -->
+    <section id="portfolio" class="py-20 px-4 max-w-7xl mx-auto">
+      <div class="mb-8">
+        <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Selected Works</span>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mt-1">
+          <h2 class="text-3xl font-extrabold text-white">Creative Portfolio</h2>
+          <p class="text-xs text-slate-400">Click any category tab to filter, or view all designs side by side.</p>
+        </div>
+        <!-- Horizontal Scrollable Filter Tabs -->
+        <div id="portfolioFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-4 mt-3 border-b border-slate-800/80"></div>
+      </div>
+      <!-- Horizontal 3-Column Portfolio Grid -->
+      <div id="portfolioContainer"></div>
+    </section>
+
+    <!-- OFFICIAL PRICE LIST & PACKAGES -->
+    <section id="packages" class="py-20 px-4 bg-slate-900/40 border-y border-slate-800/60">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Official Price List (LKR)</span>
+          <h2 class="text-3xl font-extrabold text-white mt-1">Design Services & Rates</h2>
+          <p class="text-slate-400 text-sm mt-2">Select any service to place your order immediately. Prices marked "(Up From)" depend on design complexity.</p>
+        </div>
+        <div id="packagesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- TERMS & CONDITIONS + PAYMENT INFO -->
+    <section id="terms" class="py-16 px-4 max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-8">
+        <div class="lg:col-span-7 glass p-6 sm:p-8 rounded-3xl space-y-5">
+          <div>
+            <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Studio Policy</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">Terms & Conditions</h2>
+          </div>
+          <ul class="space-y-4 text-sm text-slate-300">
+            <li class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold mt-0.5">●</span>
+              <div>
+                <p class="font-semibold text-white">A 50% advance payment is required before starting the project. The remaining 50% must be paid upon completion, before final file delivery.</p>
+                <p class="text-xs text-slate-400 mt-1">වැඩ ආරම්භ කිරීමට පෙර 50% ක අත්තිකාරම් මුදලක් ගෙවිය යුතුය. ඉතිරි 50% වැඩ අවසන් වූ පසු, අවසන් file ලබාදීමට පෙර ගෙවිය යුතුය.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold mt-0.5">●</span>
+              <div>
+                <p class="font-semibold text-white">The price includes up to 2–3 revision rounds. Additional revisions or major design changes will be charged separately.</p>
+                <p class="text-xs text-slate-400 mt-1">මිලට සංශෝධන වාර 2 - 3ක් ඇතුළත් වේ. අමතර සංශෝධන හෝ ප්‍රධාන design වෙනස්කම් සඳහා අමතර ගාස්තු අය කෙරේ.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold mt-0.5">●</span>
+              <div>
+                <p class="font-semibold text-white">Changes requested after final approval, including text, images, layout, or content changes, will be charged separately.</p>
+                <p class="text-xs text-slate-400 mt-1">අවසන් (design) එක අනුමත කළ පසු ඉල්ලනු ලබන text, images, layout හෝ content වෙනස්කම් සඳහා අමතර ගාස්තු අය කෙරේ.</p>
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-amber-400 font-bold mt-0.5">●</span>
+              <div>
+                <p class="font-semibold text-white">Advance payments are non-refundable once design work has commenced.</p>
+                <p class="text-xs text-slate-400 mt-1">Design වැඩ ආරම්භ කිරීමෙන් පසු ගෙවන ලද අත්තිකාරම් මුදල් ආපසු ලබා නොදේ.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-5 glass p-6 sm:p-8 rounded-3xl flex flex-col justify-between border border-amber-500/20">
+          <div>
+            <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Bank Transfer Details</span>
+            <h2 class="text-2xl font-extrabold text-white mt-1">Payment Info</h2>
+            <p class="text-xs text-slate-400 mt-2">Deposit your 50% advance or final balance to the account below and send the receipt via WhatsApp.</p>
+
+            <div class="mt-6 space-y-3 bg-slate-950/80 p-5 rounded-2xl border border-slate-800 text-sm">
+              <div class="flex justify-between items-center border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Account No:</span>
+                <div class="flex items-center gap-2">
+                  <span class="font-extrabold text-amber-400 text-base tracking-wide" id="bankAccNo">8848334</span>
+                  <button onclick="copyBankAcc()" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-[11px] text-white font-semibold">Copy</button>
+                </div>
+              </div>
+              <div class="flex justify-between border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Account Name:</span>
+                <span class="font-bold text-white">H.M.P.C.Ranaweera</span>
+              </div>
+              <div class="flex justify-between border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Bank:</span>
+                <span class="font-bold text-white">Bank Of Ceylon (BOC)</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Branch:</span>
+                <span class="font-bold text-white">Katupotha</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+            <span class="text-slate-400">Delivery Time: <strong class="text-white">24 Hours</strong></span>
+            <a href="https://wa.me/94710103583?text=Hello%20Chathuranga%20Creation!%20Here%20is%20my%20payment%20receipt." target="_blank" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition">Send Receipt on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT REVIEWS -->
+    <section id="reviews" class="py-16 px-4 max-w-7xl mx-auto border-t border-slate-800/60">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Testimonials</span>
+          <h2 class="text-3xl font-extrabold text-white mt-1">Client Reviews</h2>
+        </div>
+        <button onclick="openReviewModal()" class="px-4 py-2.5 rounded-xl glass hover:border-amber-500/50 text-amber-400 text-xs font-bold transition">+ Write a Review</button>
+      </div>
+      <div id="reviewsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- DIRECT CLIENT ORDER FORM -->
+    <section id="order" class="py-20 px-4 bg-slate-900/40 border-t border-slate-800/60">
+      <div class="max-w-3xl mx-auto glass p-6 sm:p-10 rounded-3xl">
+        <div class="text-center mb-8">
+          <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Start Your Project</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Place a Design Order</h2>
+          <p class="text-slate-400 text-sm mt-2">Your request goes straight into our studio system. 50% advance required to begin.</p>
+        </div>
+        <form id="publicOrderForm" onsubmit="submitPublicOrder(event)" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Your Name *</label>
+              <input type="text" id="pubName" required placeholder="e.g. Kasun Perera" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">WhatsApp Number *</label>
+              <input type="tel" id="pubWhatsapp" required placeholder="e.g. 0710103583" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Select Service / Package *</label>
+            <select id="pubPackageSelect" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"></select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Project Brief / Design Details *</label>
+            <textarea id="pubNotes" rows="3" required placeholder="Describe your colors, text, size, or deadline..." class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none"></textarea>
+          </div>
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <button type="submit" class="flex-1 py-3.5 rounded-xl gold-grad text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/20 hover:opacity-95 transition">Submit Order Request</button>
+            <button type="button" onclick="sendOrderInquiryWhatsApp()" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition">Chat on WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER WITH SOCIAL LINKS -->
+    <footer class="py-12 px-4 border-t border-slate-800/80 text-center text-sm text-slate-400">
+      <div class="font-bold text-white text-base">Chathuranga Creation</div>
+      <div class="text-xs text-amber-400 mt-1">Elevate Your Brand • 3+ Years Experience • Delivery Time - 24 Hours</div>
+
+      <!-- Social Media Buttons -->
+      <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <a href="https://www.facebook.com/share/151PpRnr6cv/" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl glass hover:border-amber-500/50 text-slate-200 hover:text-amber-400 text-xs font-bold flex items-center gap-2 transition">
+          <svg class="w-4 h-4 fill-current text-blue-400" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a href="https://www.instagram.com/chathuranga_creation?jplx=MThwaXpzbGk1YW9xdg==" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl glass hover:border-amber-500/50 text-slate-200 hover:text-amber-400 text-xs font-bold flex items-center gap-2 transition">
+          <svg class="w-4 h-4 fill-current text-pink-400" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@chathuranga_creation" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl glass hover:border-amber-500/50 text-slate-200 hover:text-amber-400 text-xs font-bold flex items-center gap-2 transition">
+          <svg class="w-4 h-4 fill-current text-cyan-400" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          <span>TikTok</span>
+        </a>
+      </div>
+
+      <div class="mt-5 flex flex-wrap justify-center gap-4 text-xs">
+        <span>Email: <a href="mailto:chathurangacreation2005@gmail.com" class="text-amber-400 hover:underline">chathurangacreation2005@gmail.com</a></span>
+        <span>•</span>
+        <span>WhatsApp: <a href="https://wa.me/94710103583" target="_blank" class="text-emerald-400 hover:underline">+94 71 010 3583</a></span>
+      </div>
+      <div class="mt-4 text-xs text-slate-500">© 2026 Chathuranga Creation. All rights reserved.</div>
+    </footer>
+  </main>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/94710103583?text=Hello%20Chathuranga%20Creation!%20I%20would%20like%20to%20inquire%20about%20a%20graphic%20design%20project." target="_blank" title="Chat on WhatsApp (+94 71 010 3583)" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white flex items-center justify-center shadow-2xl shadow-emerald-500/40 transition transform hover:scale-105">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+  </a>
+
+  <!-- ========================================================= -->
+  <!-- 2. ADMIN POS & MANAGEMENT DASHBOARD                       -->
+  <!-- ========================================================= -->
+  <section id="adminView" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Studio Admin POS</span>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-white">Chathuranga Creation — Management</h1>
+        <span id="syncBadgeAdmin" class="inline-block mt-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">Ready</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="syncFromGoogleSheets()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold transition">↻ Sync Cloud Data</button>
+        <button onclick="switchView('public')" class="px-4 py-2 rounded-xl glass hover:border-amber-500 text-amber-400 text-xs font-bold transition">← Public Portfolio</button>
+      </div>
+    </div>
+
+    <!-- KPI CARDS -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+      <div class="glass p-4 rounded-2xl">
+        <div class="text-xs text-slate-400">Total Billed Revenue</div>
+        <div id="kpiTotal" class="text-xl sm:text-2xl font-extrabold text-white mt-1">LKR 0</div>
+      </div>
+      <div class="glass p-4 rounded-2xl">
+        <div class="text-xs text-slate-400">Advance Collected</div>
+        <div id="kpiAdvance" class="text-xl sm:text-2xl font-extrabold text-emerald-400 mt-1">LKR 0</div>
+      </div>
+      <div class="glass p-4 rounded-2xl">
+        <div class="text-xs text-slate-400">Balance Receivable</div>
+        <div id="kpiBalance" class="text-xl sm:text-2xl font-extrabold text-amber-400 mt-1">LKR 0</div>
+      </div>
+      <div class="glass p-4 rounded-2xl">
+        <div class="text-xs text-slate-400">Total Orders</div>
+        <div id="kpiOrders" class="text-xl sm:text-2xl font-extrabold text-sky-400 mt-1">0</div>
+      </div>
+    </div>
+
+    <!-- ADMIN TABS -->
+    <div class="flex flex-wrap gap-2 border-b border-slate-800 pb-4 mb-6">
+      <button onclick="switchAdminTab('pos')" id="tabBtn-pos" class="admin-tab px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-500 text-slate-950">1. POS Billing</button>
+      <button onclick="switchAdminTab('orders')" id="tabBtn-orders" class="admin-tab px-4 py-2.5 rounded-xl text-xs font-semibold glass text-slate-300">2. Orders & Bills</button>
+      <button onclick="switchAdminTab('portfolio')" id="tabBtn-portfolio" class="admin-tab px-4 py-2.5 rounded-xl text-xs font-semibold glass text-slate-300">3. Portfolio Manager</button>
+      <button onclick="switchAdminTab('packages')" id="tabBtn-packages" class="admin-tab px-4 py-2.5 rounded-xl text-xs font-semibold glass text-slate-300">4. Price List Manager</button>
+      <button onclick="switchAdminTab('customers')" id="tabBtn-customers" class="admin-tab px-4 py-2.5 rounded-xl text-xs font-semibold glass text-slate-300">5. Customers & Reviews</button>
+      <button onclick="switchAdminTab('settings')" id="tabBtn-settings" class="admin-tab px-4 py-2.5 rounded-xl text-xs font-semibold glass text-slate-300">6. Settings & PIN</button>
+    </div>
+
+    <!-- TAB 1: POS BILLING -->
+    <div id="adminTab-pos" class="admin-panel grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 glass p-6 rounded-3xl space-y-5">
+        <h2 class="text-lg font-bold text-white">Quick Add Service From Price List</h2>
+        <div id="posQuickPackages" class="grid sm:grid-cols-2 gap-2.5"></div>
+
+        <div class="pt-4 border-t border-slate-800">
+          <h3 class="text-sm font-bold text-slate-300 mb-3">Add Custom Line Item / Extra Revision</h3>
+          <div class="grid sm:grid-cols-12 gap-2">
+            <input type="text" id="customItemName" placeholder="Item / Service Name" class="sm:col-span-6 px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+            <input type="number" id="customItemQty" value="1" min="1" placeholder="Qty" class="sm:col-span-2 px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+            <input type="number" id="customItemPrice" placeholder="Price (LKR)" class="sm:col-span-4 px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          </div>
+          <button onclick="addCustomPosItem()" class="mt-2.5 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-bold">+ Add Item to Bill</button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 glass p-6 rounded-3xl space-y-4">
+        <h2 class="text-lg font-bold text-white">Current Invoice / Order</h2>
+        <div class="space-y-3">
+          <div>
+            <label class="text-xs text-slate-400">Select Saved Customer (Optional)</label>
+            <select id="posCustomerSelect" onchange="fillCustomerFromSelect()" class="w-full mt-1 px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></select>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <input type="text" id="posCustName" placeholder="Customer Name *" class="px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+            <input type="tel" id="posCustWhatsapp" placeholder="WhatsApp (947...)" class="px-3 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          </div>
+        </div>
+
+        <div id="posCartList" class="divide-y divide-slate-800 max-h-48 overflow-y-auto border-y border-slate-800 py-2 text-sm"></div>
+
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between text-slate-400"><span>Subtotal:</span><span id="posSubtotal" class="font-bold text-white">LKR 0</span></div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-slate-400">Discount (LKR):</span>
+            <input type="number" id="posDiscount" value="0" min="0" oninput="recalcPosTotals()" class="w-28 px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-700 text-right text-white">
+          </div>
+          <div class="flex justify-between text-base font-extrabold text-amber-400 pt-1 border-t border-slate-800">
+            <span>Net Total:</span><span id="posNetTotal">LKR 0</span>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">
+              <span class="text-slate-400">Advance Paid:</span>
+              <button type="button" onclick="applyHalfAdvance()" class="px-2 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-700/50 text-[10px] font-bold" title="Set 50% Advance">50%</button>
+            </div>
+            <input type="number" id="posAdvance" value="0" min="0" oninput="recalcPosTotals()" class="w-28 px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-700 text-right text-emerald-400 font-bold">
+          </div>
+          <div class="flex justify-between font-bold text-rose-400">
+            <span>Balance Due:</span><span id="posBalance">LKR 0</span>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-2">
+            <select id="posStatus" class="px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+              <option value="Pending">Pending</option>
+              <option value="Designing">Designing</option>
+              <option value="Printing">Printing</option>
+              <option value="Completed">Completed</option>
+            </select>
+            <input type="text" id="posNotes" placeholder="Order note..." class="px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white">
+          </div>
+        </div>
+
+        <button onclick="savePosOrder()" class="w-full py-3.5 rounded-xl gold-grad text-slate-950 font-extrabold text-sm shadow-lg shadow-amber-500/20 hover:opacity-95 transition">Save Order & Generate Bill</button>
+      </div>
+    </div>
+
+    <!-- TAB 2: ORDERS & INVOICES HISTORY -->
+    <div id="adminTab-orders" class="admin-panel hidden glass p-6 rounded-3xl">
+      <div class="flex flex-col sm:flex-row justify-between gap-3 mb-4">
+        <h2 class="text-lg font-bold text-white">Orders & Invoices</h2>
+        <input type="text" id="orderSearchInput" oninput="renderOrdersTable()" placeholder="Search Order ID, Customer, Phone..." class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white sm:w-72">
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="text-xs uppercase text-slate-400 border-b border-slate-800">
+            <tr>
+              <th class="py-3 px-2">Order ID</th>
+              <th class="py-3 px-2">Date</th>
+              <th class="py-3 px-2">Customer</th>
+              <th class="py-3 px-2">Total</th>
+              <th class="py-3 px-2">Balance</th>
+              <th class="py-3 px-2">Status</th>
+              <th class="py-3 px-2 text-right">Invoice / Actions</th>
+            </tr>
+          </thead>
+          <tbody id="ordersTableBody" class="divide-y divide-slate-800/70"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TAB 3: PORTFOLIO MANAGER -->
+    <div id="adminTab-portfolio" class="admin-panel hidden grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-5 glass p-6 rounded-3xl">
+        <h2 class="text-lg font-bold text-white mb-4">Upload New Design to Portfolio</h2>
+        <form onsubmit="addPortfolioWork(event)" class="space-y-3">
+          <input type="text" id="prtTitle" required placeholder="Design Title (e.g. A/L ICT Class Post)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Select Category (Matches Your Price List)</label>
+            <select id="prtCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></select>
+          </div>
+          <textarea id="prtDesc" rows="2" placeholder="Short description of artwork..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></textarea>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">Upload Image File (Saves to Google Drive)</label>
+            <input type="file" id="prtFile" accept="image/*" class="w-full text-xs text-slate-300 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-amber-500 file:text-slate-950 file:font-bold">
+          </div>
+          <div>
+            <label class="block text-xs text-slate-400 mb-1">OR Direct Image URL</label>
+            <input type="url" id="prtUrl" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          </div>
+          <button type="submit" id="prtSubmitBtn" class="w-full py-3 rounded-xl gold-grad text-slate-950 font-bold text-sm">Publish to Portfolio</button>
+        </form>
+      </div>
+      <div class="lg:col-span-7 glass p-6 rounded-3xl">
+        <h2 class="text-lg font-bold text-white mb-4">Published Portfolio Items</h2>
+        <div id="adminPortfolioList" class="grid sm:grid-cols-2 gap-4"></div>
+      </div>
+    </div>
+
+    <!-- TAB 4: PACKAGES & PRICES MANAGER -->
+    <div id="adminTab-packages" class="admin-panel hidden glass p-6 rounded-3xl space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-lg font-bold text-white">Manage Official Price List & Categories</h2>
+          <p class="text-xs text-slate-400">Any price or category update immediately reflects on both the Public Website and POS Billing.</p>
+        </div>
+        <button onclick="saveAllPackagesChanges()" class="px-5 py-2.5 rounded-xl gold-grad text-slate-950 font-bold text-xs">Save All Price Updates</button>
+      </div>
+
+      <div class="grid sm:grid-cols-12 gap-2 bg-slate-950/60 p-4 rounded-2xl border border-slate-800">
+        <input type="text" id="newPkgName" placeholder="Service Name (e.g. Logo Design)" class="sm:col-span-4 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white">
+        <input type="text" id="newPkgCat" placeholder="Category Name" class="sm:col-span-3 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white">
+        <input type="number" id="newPkgPrice" placeholder="Price (LKR)" class="sm:col-span-2 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white">
+        <input type="text" id="newPkgDesc" placeholder="Note (e.g. Up From)" class="sm:col-span-2 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white">
+        <button onclick="addNewPackage()" class="sm:col-span-1 py-2 rounded-xl bg-emerald-600 text-white font-bold text-xs">+ Add</button>
+      </div>
+
+      <div id="adminPackagesList" class="space-y-3"></div>
+    </div>
+
+    <!-- TAB 5: CUSTOMERS & REVIEWS -->
+    <div id="adminTab-customers" class="admin-panel hidden grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 glass p-6 rounded-3xl">
+        <h2 class="text-lg font-bold text-white mb-4">Customer Directory</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead class="text-xs uppercase text-slate-400 border-b border-slate-800">
+              <tr>
+                <th class="py-2">Name</th>
+                <th class="py-2">WhatsApp</th>
+                <th class="py-2">Orders</th>
+                <th class="py-2">Total Spent</th>
+                <th class="py-2 text-right">Chat</th>
+              </tr>
+            </thead>
+            <tbody id="customersTableBody" class="divide-y divide-slate-800"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="lg:col-span-5 glass p-6 rounded-3xl">
+        <h2 class="text-lg font-bold text-white mb-4">Client Reviews Moderation</h2>
+        <div id="adminReviewsList" class="space-y-3"></div>
+      </div>
+    </div>
+
+    <!-- TAB 6: SETTINGS & ADMIN PIN -->
+    <div id="adminTab-settings" class="admin-panel hidden max-w-2xl glass p-6 rounded-3xl space-y-6">
+      <div>
+        <h2 class="text-lg font-bold text-white">Google Sheets & Drive Cloud Connection</h2>
+        <p class="text-xs text-slate-400 mt-1">Connected to your Chathuranga Creation Database via Google Apps Script.</p>
+        <input type="url" id="settingsScriptUrl" class="w-full mt-3 px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-slate-200">
+        <div class="flex gap-2 mt-3">
+          <button onclick="saveScriptUrlSetting()" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold">Save & Reconnect</button>
+          <button onclick="syncFromGoogleSheets()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 text-xs font-bold">Sync Now</button>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-slate-800">
+        <h2 class="text-lg font-bold text-white">Change Admin Login PIN</h2>
+        <p class="text-xs text-slate-400 mt-1">Default PIN is 1234. Change anytime and sync to Google Sheets.</p>
+        <div class="flex gap-2 mt-3">
+          <input type="password" id="newAdminPinInput" placeholder="Enter New PIN (4-8 digits)" class="flex-1 px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          <button onclick="changeAdminPin()" class="px-5 py-2.5 rounded-xl gold-grad text-slate-950 font-bold text-xs">Update PIN</button>
+        </div>
+      </div>
+
+      <div class="pt-5 border-t border-slate-800">
+        <h2 class="text-lg font-bold text-white">Invoice Footer Note</h2>
+        <textarea id="invoiceFooterInput" rows="2" class="w-full mt-2 px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-xs text-white"></textarea>
+        <button onclick="saveFooterNote()" class="mt-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 text-xs font-bold">Save Footer Note</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- MODALS (PIN, PORTFOLIO PREVIEW, REVIEW, INVOICE PDF/WA)   -->
+  <!-- ========================================================= -->
+
+  <!-- PIN LOGIN MODAL -->
+  <div id="pinModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass max-w-sm w-full p-6 rounded-3xl text-center space-y-4">
+      <h3 class="text-lg font-bold text-white">Admin POS Access</h3>
+      <p class="text-xs text-slate-400">Enter your Studio Admin PIN (Default: 1234)</p>
+      <input type="password" id="pinInput" placeholder="••••" class="w-full text-center tracking-widest text-xl px-4 py-3 rounded-xl bg-slate-950 border border-slate-700 text-white focus:border-amber-500 focus:outline-none">
+      <div class="flex gap-2">
+        <button onclick="closePinModal()" class="flex-1 py-2.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">Cancel</button>
+        <button onclick="verifyAdminPin()" class="flex-1 py-2.5 rounded-xl gold-grad text-slate-950 text-xs font-bold">Unlock POS</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="glass max-w-2xl w-full rounded-3xl overflow-hidden">
+      <img id="lbImage" src="" alt="Preview" class="w-full max-h-[60vh] object-cover bg-slate-900">
+      <div class="p-6">
+        <span id="lbCategory" class="text-xs font-bold text-amber-400 uppercase"></span>
+        <h3 id="lbTitle" class="text-xl font-bold text-white mt-1"></h3>
+        <p id="lbDesc" class="text-sm text-slate-400 mt-2"></p>
+        <div class="mt-5 flex justify-end gap-3">
+          <button onclick="closeLightbox()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">Close</button>
+          <button onclick="orderFromLightbox()" class="px-5 py-2 rounded-xl gold-grad text-slate-950 text-xs font-bold">Order Similar Design</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD REVIEW MODAL -->
+  <div id="reviewModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass max-w-md w-full p-6 rounded-3xl space-y-4">
+      <h3 class="text-lg font-bold text-white">Share Your Feedback</h3>
+      <form onsubmit="submitClientReview(event)" class="space-y-3">
+        <input type="text" id="revName" required placeholder="Your Name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+        <input type="text" id="revRole" placeholder="Business / Role (Optional)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+        <select id="revRating" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white">
+          <option value="5">⭐⭐⭐⭐⭐ (5/5 Excellent)</option>
+          <option value="4">⭐⭐⭐⭐ (4/5 Great)</option>
+          <option value="3">⭐⭐⭐ (3/5 Good)</option>
+        </select>
+        <textarea id="revComment" required rows="3" placeholder="Write your review..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white"></textarea>
+        <div class="flex gap-2 pt-2">
+          <button type="button" onclick="closeReviewModal()" class="flex-1 py-2.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">Cancel</button>
+          <button type="submit" class="flex-1 py-2.5 rounded-xl gold-grad text-slate-950 text-xs font-bold">Submit Review</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- INVOICE PDF / PRINT / WHATSAPP MODAL -->
+  <div id="invoiceModal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-slate-900 border border-slate-700 max-w-2xl w-full rounded-3xl overflow-hidden shadow-2xl my-auto">
+      <div class="no-print px-6 py-4 bg-slate-950 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
+        <span class="font-bold text-white text-sm">Studio Invoice Preview</span>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="downloadInvoicePDF()" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">⬇ Download PDF</button>
+          <button onclick="window.print()" class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs">🖨 Print Bill</button>
+          <button onclick="sendInvoiceWhatsApp()" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs">📲 Send WhatsApp</button>
+          <button onclick="closeInvoiceModal()" class="px-3 py-2 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs">✕</button>
+        </div>
+      </div>
+
+      <!-- PRINTABLE WHITE A4 INVOICE SHEET (INVOICE-ONLY LOGO) -->
+      <div id="printableInvoiceArea" class="bg-white text-slate-900 p-8 sm:p-10">
+        <div class="flex justify-between items-start border-b-2 border-slate-900 pb-6">
+          <div>
+            <img src="data:image/png;base64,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" alt="Chathuranga Creation" class="h-12 w-auto object-contain mb-2">
+            <p class="text-xs text-slate-600">Graphic Design, Branding & Print Artwork Studio</p>
+            <p class="text-xs text-slate-600">Email: chathurangacreation2005@gmail.com</p>
+            <p class="text-xs text-slate-600">WhatsApp: +94 71 010 3583</p>
+          </div>
+          <div class="text-right">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-600">INVOICE</span>
+            <div id="invModalId" class="text-xl font-extrabold text-slate-900 mt-0.5">INV_2026_12_25_01</div>
+            <div id="invModalDate" class="text-xs text-slate-500 mt-1">2026-12-25</div>
+            <div id="invModalStatus" class="inline-block mt-2 px-2.5 py-0.5 rounded bg-slate-100 text-slate-800 text-[11px] font-bold uppercase">Pending</div>
+          </div>
+        </div>
+
+        <div class="my-6 flex justify-between text-sm">
+          <div>
+            <div class="text-xs font-bold uppercase text-slate-400">Billed To</div>
+            <div id="invModalCustName" class="font-bold text-slate-900 text-base mt-0.5">Customer Name</div>
+            <div id="invModalCustPhone" class="text-xs text-slate-600">+94 7X XXX XXXX</div>
+          </div>
+          <div class="text-right max-w-xs">
+            <div class="text-xs font-bold uppercase text-slate-400">Project Notes</div>
+            <div id="invModalNotes" class="text-xs text-slate-600 mt-0.5">-</div>
+          </div>
+        </div>
+
+        <table class="w-full text-left text-sm border-collapse my-6">
+          <thead>
+            <tr class="bg-slate-900 text-white text-xs uppercase">
+              <th class="py-2.5 px-3 rounded-tl-lg">Service / Description</th>
+              <th class="py-2.5 px-3 text-center">Qty</th>
+              <th class="py-2.5 px-3 text-right">Unit Price</th>
+              <th class="py-2.5 px-3 text-right rounded-tr-lg">Amount (LKR)</th>
+            </tr>
+          </thead>
+          <tbody id="invModalItems" class="divide-y divide-slate-200 border-b border-slate-300"></tbody>
+        </table>
+
+        <div class="flex justify-end">
+          <div class="w-64 space-y-1.5 text-sm">
+            <div class="flex justify-between text-slate-600"><span>Subtotal:</span><span id="invModalSub">LKR 0</span></div>
+            <div class="flex justify-between text-slate-600"><span>Discount:</span><span id="invModalDisc">LKR 0</span></div>
+            <div class="flex justify-between font-extrabold text-slate-900 text-base pt-1.5 border-t border-slate-300"><span>Net Total:</span><span id="invModalTotal">LKR 0</span></div>
+            <div class="flex justify-between text-emerald-700 font-semibold"><span>Advance Paid:</span><span id="invModalAdv">LKR 0</span></div>
+            <div class="flex justify-between font-extrabold text-rose-600 text-base pt-1.5 border-t border-slate-300"><span>Balance Due:</span><span id="invModalBal">LKR 0</span></div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-slate-200 text-xs text-slate-600 space-y-2">
+          <div class="bg-slate-50 p-3 rounded-lg border border-slate-200 flex flex-wrap justify-between gap-2">
+            <div><span class="font-bold text-slate-800">Bank:</span> Bank Of Ceylon (BOC) — Katupotha Branch</div>
+            <div><span class="font-bold text-slate-800">Acc No:</span> 8848334 (H.M.P.C.Ranaweera)</div>
+          </div>
+          <p class="text-[11px] text-slate-500 text-center pt-1" id="invModalFooter">50% advance required before starting. Includes 2–3 revision rounds. Remaining 50% due before final file delivery.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // PASTE YOUR NEW GOOGLE APPS SCRIPT WEB APP URL BELOW
+    // =========================================================================
+    const DEFAULT_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwYrRxfbYxsn7pWWT_MMN3jo2-SmlVZeCQAiFlFIhQstPlInMxao4ofx2uWiQTKikgwZQ/exec";
+
+    const OFFICIAL_CATEGORIES = [
+      "Tution Post Design",
+      "Tute Cover Design",
+      "Social Media Post Design",
+      "Flyer Design",
+      "Poster Design",
+      "Brochure Design",
+      "Menu Design",
+      "Banner Design",
+      "Invitation Design",
+      "Label Design",
+      "Packaging Design"
+    ];
+
+    let appState = {
+      scriptUrl: localStorage.getItem('cc_script_url') || DEFAULT_SCRIPT_URL,
+      adminPin: localStorage.getItem('cc_admin_pin') || '1234',
+      footerNote: localStorage.getItem('cc_footer_note') || '50% advance required before starting. Includes 2–3 revision rounds. Remaining 50% due before final file delivery.',
+      orders: [],
+      portfolio: [
+        { ID: 'PRT-01', Title: '2029 A/L ICT Theory Class Post', Category: 'Tution Post Design', Description: 'High-impact social media promotional post for G.C.E. A/L ICT classes.', Image_URL: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-02', Title: 'Science & Technology Tute Cover', Category: 'Tute Cover Design', Description: 'Modern print-ready A4 tute cover layout with clean typography.', Image_URL: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-03', Title: 'Brand Launch Social Media Creative', Category: 'Social Media Post Design', Description: 'Engaging Facebook & Instagram ad creative designed for maximum reach.', Image_URL: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-04', Title: 'Academy Admission Promotional Flyer', Category: 'Flyer Design', Description: 'Double-sided A5 promotional flyer ready for offset & digital print.', Image_URL: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-05', Title: 'Annual Concert Event Poster', Category: 'Poster Design', Description: 'Vibrant A3 event poster with bold visual hierarchy.', Image_URL: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-06', Title: 'Corporate Tri-Fold Brochure', Category: 'Brochure Design', Description: '3-fold company profile brochure with CMYK print bleeds.', Image_URL: 'https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-07', Title: 'Cafe & Restaurant Food Menu', Category: 'Menu Design', Description: 'Appetizing modern food & beverage menu layout.', Image_URL: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-08', Title: 'Outdoor Shop Hoarding & X-Banner', Category: 'Banner Design', Description: 'Large-format high-resolution print banner design.', Image_URL: 'https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-09', Title: 'Elegant Event Invitation Card', Category: 'Invitation Design', Description: 'Digital & print-ready formal event invitation artwork.', Image_URL: 'https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-10', Title: 'Organic Honey Bottle Product Label', Category: 'Label Design', Description: 'Die-cut waterproof sticker label with barcode & nutrition panel.', Image_URL: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80' },
+        { ID: 'PRT-11', Title: 'Ceylon Tea Polypacking & Box Design', Category: 'Packaging Design', Description: 'Complete commercial packaging artwork prepared for polypacking print.', Image_URL: 'https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=800&q=80' }
+      ],
+      packages: [
+        { ID: 'PKG-01', Name: 'Tution Post Design', Category: 'Tution Post Design', Price: 900, PriceNote: 'Fixed Rate', Description: 'Includes 2–3 revision rounds • Delivery within 24 hours', Active: 'Yes' },
+        { ID: 'PKG-02', Name: 'Tute Cover Design', Category: 'Tute Cover Design', Price: 1000, PriceNote: 'Fixed Rate', Description: 'Print-ready cover artwork • Includes 2–3 revision rounds', Active: 'Yes' },
+        { ID: 'PKG-03', Name: 'Social Media Post Design', Category: 'Social Media Post Design', Price: 1000, PriceNote: 'Fixed Rate', Description: 'High-resolution FB/IG creative • Includes 2–3 revision rounds', Active: 'Yes' },
+        { ID: 'PKG-04', Name: 'Flyer Design', Category: 'Flyer Design', Price: 1200, PriceNote: 'Fixed Rate', Description: 'Digital & print-ready flyer • Includes 2–3 revision rounds', Active: 'Yes' },
+        { ID: 'PKG-05', Name: 'Poster Design', Category: 'Poster Design', Price: 1500, PriceNote: 'Fixed Rate', Description: 'High-impact promotional poster • Includes 2–3 revision rounds', Active: 'Yes' },
+        { ID: 'PKG-06', Name: 'Brochure Design', Category: 'Brochure Design', Price: 3500, PriceNote: 'Up From', Description: 'Multi-fold brochure layout • Price starts from Rs. 3,500', Active: 'Yes' },
+        { ID: 'PKG-07', Name: 'Menu Design', Category: 'Menu Design', Price: 1500, PriceNote: 'Up From', Description: 'Restaurant/Cafe menu card • Price starts from Rs. 1,500', Active: 'Yes' },
+        { ID: 'PKG-08', Name: 'Banner Design', Category: 'Banner Design', Price: 1500, PriceNote: 'Fixed Rate', Description: 'Large format print/web banner • Includes 2–3 revision rounds', Active: 'Yes' },
+        { ID: 'PKG-09', Name: 'Invitation Design', Category: 'Invitation Design', Price: 1500, PriceNote: 'Fixed Rate', Description: 'Event/Wedding digital & print card • Includes 2–3 revisions', Active: 'Yes' },
+        { ID: 'PKG-10', Name: 'Label Design', Category: 'Label Design', Price: 2000, PriceNote: 'Up From', Description: 'Product & bottle sticker label • Price starts from Rs. 2,000', Active: 'Yes' },
+        { ID: 'PKG-11', Name: 'Packaging Design', Category: 'Packaging Design', Price: 4000, PriceNote: 'Up From', Description: 'Box & polypacking CMYK artwork • Price starts from Rs. 4,000', Active: 'Yes' }
+      ],
+      customers: [],
+      reviews: [
+        { Review_ID: 'REV-01', Client_Name: 'Sujith Dissanayaka', Business_Or_Role: 'A/L ICT Lecturer', Rating: 5, Comment: 'Super fast 24-hour delivery! Our tuition posts and tute covers look very professional and attract students immediately.', Visible: 'Yes' },
+        { Review_ID: 'REV-02', Client_Name: 'Nimal Jayawardena', Business_Or_Role: 'Ceylon Spice Exports', Rating: 5, Comment: 'Chathuranga Creation designed our product labels and packaging artwork with exact print specifications. Highly recommended!', Visible: 'Yes' }
+      ]
+    };
+
+    let posCart = [];
+    let currentLightboxItem = null;
+    let currentInvoiceOrder = null;
+    let isAdminUnlocked = false;
+    let selectedPortfolioCategory = 'All';
+
+    function getLocalTodayISO() {
+      const now = new Date();
+      const yyyy = now.getFullYear();
+      const mm = String(now.getMonth() + 1).padStart(2, '0');
+      const dd = String(now.getDate()).padStart(2, '0');
+      return `${yyyy}-${mm}-${dd}`;
+    }
+
+    // Generates invoice numbers in format: INV_Year_Month_Date_XX (e.g. INV_2026_12_25_01)
+    function generateNextOrderId(dateStr) {
+      const d = dateStr || getLocalTodayISO();
+      const datePart = d.replace(/-/g, '_');
+      const prefix = `INV_${datePart}_`;
+      let maxSeq = 0;
+      appState.orders.forEach(o => {
+        const id = String(o.Order_ID || '');
+        if (id.startsWith(prefix)) {
+          const seq = parseInt(id.slice(prefix.length), 10);
+          if (!isNaN(seq) && seq > maxSeq) maxSeq = seq;
+        }
+      });
+      return prefix + String(maxSeq + 1).padStart(2, '0');
+    }
+
+    function showToast(msg, type = 'info') {
+      const el = document.getElementById('toastBanner');
+      el.textContent = msg;
+      el.className = 'fixed top-20 right-4 z-50 max-w-sm px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border transition-all ' +
+        (type === 'success' ? 'bg-emerald-950/95 border-emerald-500 text-emerald-200' :
+         type === 'error' ? 'bg-rose-950/95 border-rose-500 text-rose-200' :
+         'bg-slate-900/95 border-amber-500 text-amber-200');
+      el.classList.remove('hidden');
+      setTimeout(() => el.classList.add('hidden'), 4000);
+    }
+
+    function copyBankAcc() {
+      navigator.clipboard.writeText('8848334');
+      showToast('BOC Account No (8848334) copied to clipboard!', 'success');
+    }
+
+    // =========================================================================
+    // CORS-SAFE GOOGLE SHEETS & DRIVE SYNC ENGINE
+    // =========================================================================
+    async function syncFromGoogleSheets() {
+      const url = appState.scriptUrl;
+      if (!url || !url.startsWith('http')) {
+        document.getElementById('syncBadgeAdmin').textContent = 'Set Script URL in Settings';
+        return;
+      }
+      document.getElementById('syncBadgeAdmin').textContent = 'Syncing...';
+      try {
+        const res = await fetch(url, { method: 'GET', redirect: 'follow' });
+        const data = await res.json();
+        if (data.status === 'success') {
+          if (Array.isArray(data.orders)) appState.orders = data.orders;
+          if (Array.isArray(data.portfolio) && data.portfolio.length) appState.portfolio = data.portfolio;
+          if (Array.isArray(data.packages) && data.packages.length) appState.packages = data.packages;
+          if (Array.isArray(data.customers)) appState.customers = data.customers;
+          if (Array.isArray(data.reviews) && data.reviews.length) appState.reviews = data.reviews;
+          if (data.settings) {
+            if (data.settings.Admin_PIN) {
+              appState.adminPin = String(data.settings.Admin_PIN);
+              localStorage.setItem('cc_admin_pin', appState.adminPin);
+            }
+            if (data.settings.Invoice_Footer) {
+              appState.footerNote = data.settings.Invoice_Footer;
+              localStorage.setItem('cc_footer_note', appState.footerNote);
+            }
+          }
+          document.getElementById('syncBadgeAdmin').textContent = 'Connected to Google Sheets';
+          renderAll();
+          showToast('Synced with Google Sheets!', 'success');
+        }
+      } catch (err) {
+        document.getElementById('syncBadgeAdmin').textContent = 'Offline / Check URL';
+        console.warn('Sync notice:', err);
+      }
+    }
+
+    async function postToGoogleSheets(payload) {
+      const url = appState.scriptUrl;
+      if (!url || !url.startsWith('http')) return null;
+      try {
+        const res = await fetch(url, {
+          method: 'POST',
+          redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        return await res.json();
+      } catch (err) {
+        console.warn('POST fallback:', err);
+        return null;
+      }
+    }
+
+    // =========================================================================
+    // VIEW & NAVIGATION CONTROLS
+    // =========================================================================
+    function handleAdminButtonClick() {
+      if (isAdminUnlocked) {
+        switchView('admin');
+      } else {
+        document.getElementById('pinInput').value = '';
+        document.getElementById('pinModal').classList.remove('hidden');
+      }
+    }
+
+    function closePinModal() { document.getElementById('pinModal').classList.add('hidden'); }
+
+    function verifyAdminPin() {
+      const entered = document.getElementById('pinInput').value.trim();
+      if (entered === String(appState.adminPin)) {
+        isAdminUnlocked = true;
+        closePinModal();
+        switchView('admin');
+        showToast('Welcome to Chathuranga Creation POS!', 'success');
+      } else {
+        showToast('Incorrect PIN! Try again.', 'error');
+      }
+    }
+
+    function switchView(view) {
+      if (view === 'admin') {
+        document.getElementById('publicView').classList.add('hidden');
+        document.getElementById('publicNavLinks').classList.add('hidden');
+        document.getElementById('adminView').classList.remove('hidden');
+        document.getElementById('toggleModeBtn').textContent = 'Public Site';
+        document.getElementById('toggleModeBtn').onclick = () => switchView('public');
+        renderAdminDashboard();
+      } else {
+        document.getElementById('adminView').classList.add('hidden');
+        document.getElementById('publicView').classList.remove('hidden');
+        document.getElementById('publicNavLinks').classList.remove('hidden');
+        document.getElementById('toggleModeBtn').textContent = 'Admin POS';
+        document.getElementById('toggleModeBtn').onclick = handleAdminButtonClick;
+        renderPublicSite();
+      }
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll('.admin-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('adminTab-' + tabName).classList.remove('hidden');
+      document.querySelectorAll('.admin-tab').forEach(b => {
+        b.className = 'admin-tab px-4 py-2.5 rounded-xl text-xs font-semibold glass text-slate-300';
+      });
+      document.getElementById('tabBtn-' + tabName).className = 'admin-tab px-4 py-2.5 rounded-xl text-xs font-bold bg-amber-500 text-slate-950';
+    }
+
+    // =========================================================================
+    // HORIZONTAL PORTFOLIO GALLERY ENGINE
+    // =========================================================================
+    function getAllCategories() {
+      const fromItems = appState.portfolio.map(p => p.Category).filter(Boolean);
+      const fromPkgs = appState.packages.map(p => p.Category).filter(Boolean);
+      return Array.from(new Set([...OFFICIAL_CATEGORIES, ...fromPkgs, ...fromItems]));
+    }
+
+    function renderPublicSite() {
+      renderPortfolioCategoryFilterBar();
+      renderPortfolioHorizontalGrid(selectedPortfolioCategory);
+      renderPublicPackages();
+      renderPublicReviews();
+    }
+
+    function renderPortfolioCategoryFilterBar() {
+      const cats = ['All', ...getAllCategories()];
+      document.getElementById('portfolioFilters').innerHTML = cats.map(cat => {
+        const count = cat === 'All' ? appState.portfolio.length : appState.portfolio.filter(p => p.Category === cat).length;
+        const isActive = selectedPortfolioCategory === cat;
+        return `
+          <button onclick="selectPortfolioCategory('${cat.replace(/'/g, "\\'")}')"
+            class="shrink-0 whitespace-nowrap px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 ${isActive ? 'bg-amber-500 text-slate-950 shadow-lg shadow-amber-500/20' : 'glass text-slate-300 hover:text-white hover:border-amber-500/40'}">
+            <span>${cat}</span>
+            <span class="px-1.5 py-0.5 rounded-md text-[10px] ${isActive ? 'bg-slate-950/20 text-slate-950' : 'bg-slate-800 text-amber-400'}">${count}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectPortfolioCategory(cat) {
+      selectedPortfolioCategory = cat;
+      renderPortfolioCategoryFilterBar();
+      renderPortfolioHorizontalGrid(cat);
+    }
+
+    function renderPortfolioHorizontalGrid(filterCat = 'All') {
+      const container = document.getElementById('portfolioContainer');
+      const items = filterCat === 'All'
+        ? appState.portfolio
+        : appState.portfolio.filter(p => p.Category === filterCat);
+
+      if (!items.length) {
+        container.innerHTML = `
+          <div class="glass p-10 rounded-3xl text-center space-y-3">
+            <p class="text-slate-400 text-sm">Samples for <strong class="text-white">${filterCat}</strong> will be uploaded soon.</p>
+            <button onclick="selectPackageForOrder('${filterCat.replace(/'/g, "\\'")}')" class="px-5 py-2.5 rounded-xl gold-grad text-slate-950 text-xs font-bold">Order ${filterCat} Now</button>
+          </div>
+        `;
+        return;
+      }
+
+      const cardsHtml = items.map(item => `
+        <div onclick="openLightbox('${item.ID}')" class="group glass rounded-2xl overflow-hidden cursor-pointer hover:border-amber-500/50 transition flex flex-col justify-between">
+          <div>
+            <div class="aspect-[4/3] overflow-hidden bg-slate-900 relative">
+              <img src="${item.Image_URL}" alt="${item.Title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-slate-950/85 backdrop-blur text-[10px] font-bold text-amber-400 border border-white/10">${item.Category}</span>
+            </div>
+            <div class="p-5">
+              <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition">${item.Title}</h3>
+              <p class="text-xs text-slate-400 mt-1.5 line-clamp-2">${item.Description || ''}</p>
+            </div>
+          </div>
+          <div class="px-5 pb-4 pt-2 border-t border-slate-800/60 flex items-center justify-between text-xs">
+            <span class="text-slate-400">Click to preview</span>
+            <span class="text-amber-400 font-bold group-hover:translate-x-0.5 transition">View →</span>
+          </div>
+        </div>
+      `).join('');
+
+      container.innerHTML = `
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          ${cardsHtml}
+        </div>
+      `;
+    }
+
+    function openLightbox(id) {
+      const item = appState.portfolio.find(p => p.ID === id);
+      if (!item) return;
+      currentLightboxItem = item;
+      document.getElementById('lbImage').src = item.Image_URL;
+      document.getElementById('lbCategory').textContent = item.Category;
+      document.getElementById('lbTitle').textContent = item.Title;
+      document.getElementById('lbDesc').textContent = item.Description || '';
+      document.getElementById('lightboxModal').classList.remove('hidden');
+    }
+
+    function closeLightbox() { document.getElementById('lightboxModal').classList.add('hidden'); }
+
+    function orderFromLightbox() {
+      closeLightbox();
+      selectPackageForOrder(currentLightboxItem.Category);
+      document.getElementById('pubNotes').value = `Interested in a design similar to: ${currentLightboxItem.Title} (${currentLightboxItem.Category})`;
+    }
+
+    // =========================================================================
+    // OFFICIAL PRICE LIST & REVIEWS
+    // =========================================================================
+    function renderPublicPackages() {
+      const activePkgs = appState.packages.filter(p => String(p.Active).toLowerCase() !== 'no');
+      document.getElementById('packagesGrid').innerHTML = activePkgs.map(pkg => `
+        <div class="glass p-6 rounded-3xl flex flex-col justify-between hover:border-amber-500/40 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-amber-400 uppercase tracking-wider">${pkg.Category}</span>
+              ${pkg.PriceNote === 'Up From' ? '<span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 text-[10px] font-bold">Up From</span>' : ''}
+            </div>
+            <h3 class="text-lg font-bold text-white mt-1.5">${pkg.Name}</h3>
+            <div class="text-2xl font-extrabold text-white mt-3">
+              Rs. ${Number(pkg.Price).toLocaleString()}.00
+              ${pkg.PriceNote === 'Up From' ? '<span class="text-xs font-semibold text-slate-400">(Up From)</span>' : ''}
+            </div>
+            <p class="text-xs text-slate-400 mt-3 leading-relaxed">${pkg.Description || ''}</p>
+          </div>
+          <button onclick="selectPackageForOrder('${pkg.Name.replace(/'/g, "\\'")}')" class="mt-6 w-full py-3 rounded-xl bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-bold text-xs transition">Order Now</button>
+        </div>
+      `).join('');
+
+      document.getElementById('pubPackageSelect').innerHTML = activePkgs.map(pkg =>
+        `<option value="${pkg.Name} - Rs. ${pkg.Price}">${pkg.Name} — Rs. ${Number(pkg.Price).toLocaleString()}.00 ${pkg.PriceNote === 'Up From' ? '(Up From)' : ''}</option>`
+      ).join('') + `<option value="Custom Design Project">Custom Design Project</option>`;
+    }
+
+    function selectPackageForOrder(pkgName) {
+      const sel = document.getElementById('pubPackageSelect');
+      for (let i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value.toLowerCase().startsWith(pkgName.toLowerCase())) { sel.selectedIndex = i; break; }
+      }
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderPublicReviews() {
+      const visibleRevs = appState.reviews.filter(r => String(r.Visible).toLowerCase() !== 'no');
+      document.getElementById('reviewsGrid').innerHTML = visibleRevs.map(r => `
+        <div class="glass p-6 rounded-2xl space-y-3">
+          <div class="text-amber-400 text-sm">${'⭐'.repeat(Number(r.Rating) || 5)}</div>
+          <p class="text-sm text-slate-300 italic">"${r.Comment}"</p>
+          <div>
+            <div class="text-sm font-bold text-white">${r.Client_Name}</div>
+            <div class="text-xs text-slate-400">${r.Business_Or_Role || 'Verified Client'}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openReviewModal() { document.getElementById('reviewModal').classList.remove('hidden'); }
+    function closeReviewModal() { document.getElementById('reviewModal').classList.add('hidden'); }
+
+    async function submitClientReview(e) {
+      e.preventDefault();
+      const review = {
+        Review_ID: 'REV-' + Math.floor(100 + Math.random() * 900),
+        Client_Name: document.getElementById('revName').value.trim(),
+        Business_Or_Role: document.getElementById('revRole').value.trim() || 'Client',
+        Rating: Number(document.getElementById('revRating').value),
+        Comment: document.getElementById('revComment').value.trim(),
+        Visible: 'Yes'
+      };
+      appState.reviews.unshift(review);
+      renderPublicReviews();
+      closeReviewModal();
+      e.target.reset();
+      showToast('Thank you! Your review has been published.', 'success');
+      await postToGoogleSheets({ action: 'addReview', review });
+    }
+
+    async function submitPublicOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('pubName').value.trim();
+      const phone = document.getElementById('pubWhatsapp').value.trim();
+      const pkgText = document.getElementById('pubPackageSelect').value;
+      const notes = document.getElementById('pubNotes').value.trim();
+
+      const matchedPkg = appState.packages.find(p => pkgText.startsWith(p.Name));
+      const price = matchedPkg ? Number(matchedPkg.Price) : 0;
+      const itemName = matchedPkg ? matchedPkg.Name : pkgText;
+
+      const today = getLocalTodayISO();
+      const orderId = generateNextOrderId(today);
+      const newOrder = {
+        Order_ID: orderId, Date: today, Customer_Name: name, WhatsApp: phone,
+        Items_JSON: JSON.stringify([{ name: itemName, qty: 1, price }]),
+        Subtotal: price, Discount: 0, Total: price, Advance: 0, Balance: price,
+        Status: 'Pending', Notes: notes
+      };
+
+      appState.orders.unshift(newOrder);
+      upsertLocalCustomer(name, phone, price, today);
+      e.target.reset();
+      showToast(`Order ${orderId} received! Please pay 50% advance to start.`, 'success');
+      await postToGoogleSheets({ action: 'saveOrder', order: newOrder, customers: appState.customers });
+    }
+
+    function sendOrderInquiryWhatsApp() {
+      const name = document.getElementById('pubName').value.trim() || 'Client';
+      const pkg = document.getElementById('pubPackageSelect').value;
+      const notes = document.getElementById('pubNotes').value.trim();
+      const msg = `Hello Chathuranga Creation!%0A*Name:* ${encodeURIComponent(name)}%0A*Service:* ${encodeURIComponent(pkg)}%0A*Details:* ${encodeURIComponent(notes)}`;
+      window.open(`https://wa.me/94710103583?text=${msg}`, '_blank');
+    }
+
+    // =========================================================================
+    // ADMIN POS, ORDERS, PORTFOLIO, PACKAGES, CUSTOMERS & SETTINGS
+    // =========================================================================
+    function renderAdminDashboard() {
+      const totalRev = appState.orders.reduce((s, o) => s + Number(o.Total || 0), 0);
+      const totalAdv = appState.orders.reduce((s, o) => s + Number(o.Advance || 0), 0);
+      const totalBal = appState.orders.reduce((s, o) => s + Number(o.Balance || 0), 0);
+      document.getElementById('kpiTotal').textContent = 'LKR ' + totalRev.toLocaleString();
+      document.getElementById('kpiAdvance').textContent = 'LKR ' + totalAdv.toLocaleString();
+      document.getElementById('kpiBalance').textContent = 'LKR ' + totalBal.toLocaleString();
+      document.getElementById('kpiOrders').textContent = appState.orders.length;
+
+      document.getElementById('posQuickPackages').innerHTML = appState.packages.map(p => `
+        <button onclick="addPosItem('${p.Name.replace(/'/g, "\\'")}', 1, ${p.Price})" class="p-3 rounded-xl bg-slate-950/80 hover:border-amber-500 border border-slate-800 text-left transition flex justify-between items-center">
+          <div>
+            <div class="text-xs font-bold text-white">${p.Name}</div>
+            <div class="text-[11px] text-slate-400">${p.PriceNote || 'Fixed Rate'}</div>
+          </div>
+          <span class="text-xs font-extrabold text-amber-400">Rs. ${Number(p.Price).toLocaleString()}</span>
+        </button>
+      `).join('');
+
+      document.getElementById('posCustomerSelect').innerHTML = `<option value="">-- New / Walk-in Customer --</option>` +
+        appState.customers.map(c => `<option value="${c.Customer_ID}">${c.Name} (${c.WhatsApp})</option>`).join('');
+
+      const cats = getAllCategories();
+      document.getElementById('prtCategory').innerHTML = cats.map(c => `<option value="${c}">${c}</option>`).join('');
+
+      renderPosCart();
+      renderOrdersTable();
+      renderAdminPortfolio();
+      renderAdminPackages();
+      renderCustomersAndReviews();
+
+      document.getElementById('settingsScriptUrl').value = appState.scriptUrl;
+      document.getElementById('invoiceFooterInput').value = appState.footerNote;
+    }
+
+    function fillCustomerFromSelect() {
+      const id = document.getElementById('posCustomerSelect').value;
+      const c = appState.customers.find(x => x.Customer_ID === id);
+      if (c) {
+        document.getElementById('posCustName').value = c.Name;
+        document.getElementById('posCustWhatsapp').value = c.WhatsApp;
+      }
+    }
+
+    function addPosItem(name, qty, price) {
+      const existing = posCart.find(i => i.name === name && i.price === Number(price));
+      if (existing) existing.qty += Number(qty);
+      else posCart.push({ name, qty: Number(qty), price: Number(price) });
+      renderPosCart();
+    }
+
+    function addCustomPosItem() {
+      const name = document.getElementById('customItemName').value.trim();
+      const qty = Number(document.getElementById('customItemQty').value) || 1;
+      const price = Number(document.getElementById('customItemPrice').value) || 0;
+      if (!name || price <= 0) return showToast('Enter item name and valid price.', 'error');
+      addPosItem(name, qty, price);
+      document.getElementById('customItemName').value = '';
+      document.getElementById('customItemPrice').value = '';
+    }
+
+    function removePosItem(idx) {
+      posCart.splice(idx, 1);
+      renderPosCart();
+    }
+
+    function applyHalfAdvance() {
+      const sub = posCart.reduce((s, i) => s + (i.qty * i.price), 0);
+      const disc = Number(document.getElementById('posDiscount').value) || 0;
+      const net = Math.max(0, sub - disc);
+      document.getElementById('posAdvance').value = Math.round(net * 0.5);
+      recalcPosTotals();
+    }
+
+    function renderPosCart() {
+      const list = document.getElementById('posCartList');
+      if (!posCart.length) {
+        list.innerHTML = '<div class="text-xs text-slate-500 py-4 text-center">No items added yet. Click a service from the Price List on the left.</div>';
+      } else {
+        list.innerHTML = posCart.map((item, idx) => `
+          <div class="py-2 flex items-center justify-between gap-2">
+            <div>
+              <div class="font-semibold text-white text-xs">${item.name}</div>
+              <div class="text-[11px] text-slate-400">${item.qty} x Rs. ${item.price.toLocaleString()}</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-amber-400 text-xs">Rs. ${(item.qty * item.price).toLocaleString()}</span>
+              <button onclick="removePosItem(${idx})" class="text-rose-400 hover:text-rose-300 text-xs font-bold">✕</button>
+            </div>
+          </div>
+        `).join('');
+      }
+      recalcPosTotals();
+    }
+
+    function recalcPosTotals() {
+      const sub = posCart.reduce((s, i) => s + (i.qty * i.price), 0);
+      const disc = Number(document.getElementById('posDiscount').value) || 0;
+      const net = Math.max(0, sub - disc);
+      const adv = Number(document.getElementById('posAdvance').value) || 0;
+      const bal = Math.max(0, net - adv);
+
+      document.getElementById('posSubtotal').textContent = 'LKR ' + sub.toLocaleString();
+      document.getElementById('posNetTotal').textContent = 'LKR ' + net.toLocaleString();
+      document.getElementById('posBalance').textContent = 'LKR ' + bal.toLocaleString();
+    }
+
+    function upsertLocalCustomer(name, phone, spent, date) {
+      if (!name) return;
+      const cleanPhone = String(phone || '').replace(/\s+/g, '');
+      let existing = appState.customers.find(c => (cleanPhone && c.WhatsApp === cleanPhone) || c.Name.toLowerCase() === name.toLowerCase());
+      if (existing) {
+        existing.Total_Orders = Number(existing.Total_Orders || 0) + 1;
+        existing.Total_Spent = Number(existing.Total_Spent || 0) + Number(spent || 0);
+        existing.Last_Order_Date = date;
+        if (cleanPhone) existing.WhatsApp = cleanPhone;
+      } else {
+        appState.customers.unshift({
+          Customer_ID: 'CUST-' + String(appState.customers.length + 1).padStart(2, '0'),
+          Name: name, WhatsApp: cleanPhone, Total_Orders: 1, Total_Spent: Number(spent || 0), Last_Order_Date: date
+        });
+      }
+    }
+
+    async function savePosOrder() {
+      if (!posCart.length) return showToast('Please add at least one item to the bill.', 'error');
+      const name = document.getElementById('posCustName').value.trim() || 'Walk-in Client';
+      const phone = document.getElementById('posCustWhatsapp').value.trim();
+      const sub = posCart.reduce((s, i) => s + (i.qty * i.price), 0);
+      const disc = Number(document.getElementById('posDiscount').value) || 0;
+      const total = Math.max(0, sub - disc);
+      const adv = Number(document.getElementById('posAdvance').value) || 0;
+      const bal = Math.max(0, total - adv);
+      const status = document.getElementById('posStatus').value;
+      const notes = document.getElementById('posNotes').value.trim();
+      const today = getLocalTodayISO();
+      const orderId = generateNextOrderId(today);
+
+      const newOrder = {
+        Order_ID: orderId, Date: today, Customer_Name: name, WhatsApp: phone,
+        Items_JSON: JSON.stringify(posCart), Subtotal: sub, Discount: disc,
+        Total: total, Advance: adv, Balance: bal, Status: status, Notes: notes
+      };
+
+      appState.orders.unshift(newOrder);
+      upsertLocalCustomer(name, phone, total, today);
+      posCart = [];
+      document.getElementById('posCustName').value = '';
+      document.getElementById('posCustWhatsapp').value = '';
+      document.getElementById('posDiscount').value = '0';
+      document.getElementById('posAdvance').value = '0';
+      document.getElementById('posNotes').value = '';
+
+      renderAdminDashboard();
+      openInvoiceModal(orderId);
+      showToast(`Invoice ${orderId} saved!`, 'success');
+      await postToGoogleSheets({ action: 'saveOrder', order: newOrder, customers: appState.customers });
+    }
+
+    function renderOrdersTable() {
+      const q = (document.getElementById('orderSearchInput')?.value || '').toLowerCase();
+      const filtered = appState.orders.filter(o =>
+        String(o.Order_ID || '').toLowerCase().includes(q) ||
+        String(o.Customer_Name || '').toLowerCase().includes(q) ||
+        String(o.WhatsApp || '').toLowerCase().includes(q)
+      );
+
+      if (!filtered.length) {
+        document.getElementById('ordersTableBody').innerHTML = `
+          <tr>
+            <td colspan="7" class="py-8 text-center text-slate-400 text-xs">No orders or invoices found.</td>
+          </tr>
+        `;
+        return;
+      }
+
+      document.getElementById('ordersTableBody').innerHTML = filtered.map(o => `
+        <tr class="hover:bg-slate-800/40">
+          <td class="py-3 px-2 font-bold text-amber-400">${o.Order_ID}</td>
+          <td class="py-3 px-2 text-xs text-slate-400">${o.Date}</td>
+          <td class="py-3 px-2">
+            <div class="font-semibold text-white">${o.Customer_Name}</div>
+            <div class="text-xs text-slate-400">${o.WhatsApp || '-'}</div>
+          </td>
+          <td class="py-3 px-2 font-bold text-white">LKR ${Number(o.Total || 0).toLocaleString()}</td>
+          <td class="py-3 px-2 font-bold ${Number(o.Balance || 0) > 0 ? 'text-rose-400' : 'text-emerald-400'}">LKR ${Number(o.Balance || 0).toLocaleString()}</td>
+          <td class="py-3 px-2">
+            <select onchange="updateOrderStatus('${o.Order_ID}', this.value)" class="px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-700 text-xs text-white">
+              ${['Pending', 'Designing', 'Printing', 'Completed'].map(st => `<option value="${st}" ${o.Status === st ? 'selected' : ''}>${st}</option>`).join('')}
+            </select>
+          </td>
+          <td class="py-3 px-2 text-right">
+            <div class="inline-flex items-center justify-end gap-1.5">
+              <button onclick="openInvoiceModal('${o.Order_ID}')" class="px-3 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition">Bill / PDF</button>
+              <button onclick="deleteOrder('${o.Order_ID}')" class="px-3 py-1.5 rounded-lg bg-rose-950/90 hover:bg-rose-600 text-rose-300 hover:text-white border border-rose-700/50 font-bold text-xs transition">Delete</button>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    async function deleteOrder(orderId) {
+      if (!confirm(`ඔබට ${orderId} ඇණවුම සම්පූර්ණයෙන්ම මකා දැමීමට අවශ්‍යද?`)) {
+        return;
+      }
+
+      appState.orders = appState.orders.filter(o => String(o.Order_ID) !== String(orderId));
+      renderAdminDashboard();
+      showToast(`Order ${orderId} deleting from Google Sheets...`, 'info');
+
+      await postToGoogleSheets({ action: 'deleteOrder', orderId: orderId });
+      showToast(`Order ${orderId} deleted!`, 'success');
+    }
+
+    async function updateOrderStatus(orderId, newStatus) {
+      const o = appState.orders.find(x => x.Order_ID === orderId);
+      if (o) o.Status = newStatus;
+      showToast(`Order ${orderId} updated to ${newStatus}`, 'info');
+      await postToGoogleSheets({ action: 'updateOrderStatus', orderId, status: newStatus });
+    }
+
+    // =========================================================================
+    // INVOICE MODAL (PDF DOWNLOAD + PRINT + WHATSAPP SHARE)
+    // =========================================================================
+    function openInvoiceModal(orderId) {
+      const o = appState.orders.find(x => x.Order_ID === orderId);
+      if (!o) return;
+      currentInvoiceOrder = o;
+
+      document.getElementById('invModalId').textContent = o.Order_ID;
+      document.getElementById('invModalDate').textContent = o.Date;
+      document.getElementById('invModalStatus').textContent = o.Status;
+      document.getElementById('invModalCustName').textContent = o.Customer_Name;
+      document.getElementById('invModalCustPhone').textContent = o.WhatsApp || 'N/A';
+      document.getElementById('invModalNotes').textContent = o.Notes || '-';
+      document.getElementById('invModalFooter').textContent = appState.footerNote;
+
+      let items = [];
+      try { items = typeof o.Items_JSON === 'string' ? JSON.parse(o.Items_JSON) : o.Items_JSON; } catch (e) {}
+      document.getElementById('invModalItems').innerHTML = items.map(i => `
+        <tr>
+          <td class="py-2.5 px-3 font-medium text-slate-800">${i.name}</td>
+          <td class="py-2.5 px-3 text-center text-slate-600">${i.qty}</td>
+          <td class="py-2.5 px-3 text-right text-slate-600">${Number(i.price).toLocaleString()}</td>
+          <td class="py-2.5 px-3 text-right font-bold text-slate-900">${(Number(i.qty) * Number(i.price)).toLocaleString()}</td>
+        </tr>
+      `).join('');
+
+      document.getElementById('invModalSub').textContent = 'LKR ' + Number(o.Subtotal || 0).toLocaleString();
+      document.getElementById('invModalDisc').textContent = 'LKR ' + Number(o.Discount || 0).toLocaleString();
+      document.getElementById('invModalTotal').textContent = 'LKR ' + Number(o.Total || 0).toLocaleString();
+      document.getElementById('invModalAdv').textContent = 'LKR ' + Number(o.Advance || 0).toLocaleString();
+      document.getElementById('invModalBal').textContent = 'LKR ' + Number(o.Balance || 0).toLocaleString();
+
+      document.getElementById('invoiceModal').classList.remove('hidden');
+    }
+
+    function closeInvoiceModal() { document.getElementById('invoiceModal').classList.add('hidden'); }
+
+    function downloadInvoicePDF() {
+      if (!currentInvoiceOrder) return;
+      const element = document.getElementById('printableInvoiceArea');
+      const opt = {
+        margin: 0.3,
+        filename: `${currentInvoiceOrder.Order_ID}_Chathuranga_Creation.pdf`,
+        image: { type: 'jpeg', quality: 0.98 },
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+      };
+      html2pdf().set(opt).from(element).save();
+      showToast('Downloading PDF Invoice...', 'success');
+    }
+
+    function sendInvoiceWhatsApp() {
+      if (!currentInvoiceOrder) return;
+      const o = currentInvoiceOrder;
+      let phone = String(o.WhatsApp || '').replace(/[^0-9]/g, '');
+      if (phone.startsWith('0')) phone = '94' + phone.slice(1);
+      if (!phone) return showToast('Customer WhatsApp number not found!', 'error');
+
+      let items = [];
+      try { items = typeof o.Items_JSON === 'string' ? JSON.parse(o.Items_JSON) : o.Items_JSON; } catch (e) {}
+      const itemLines = items.map(i => `• ${i.name} (${i.qty}x) - Rs. ${(i.qty * i.price).toLocaleString()}`).join('%0A');
+
+      const msg = `*CHATHURANGA CREATION - INVOICE*%0A` +
+        `Invoice No: *${o.Order_ID}*%0A` +
+        `Date: ${o.Date}%0A` +
+        `Customer: ${encodeURIComponent(o.Customer_Name)}%0A%0A` +
+        `*Order Details:*%0A${itemLines}%0A%0A` +
+        `Total: *Rs. ${Number(o.Total).toLocaleString()}*%0A` +
+        `Advance Paid: Rs. ${Number(o.Advance).toLocaleString()}%0A` +
+        `Balance Due: *Rs. ${Number(o.Balance).toLocaleString()}*%0A` +
+        `Status: ${o.Status}%0A%0A` +
+        `*Payment Info (BOC - Katupotha):*%0A` +
+        `Acc No: 8848334 | Name: H.M.P.C.Ranaweera%0A` +
+        `_(50% advance required before starting. Includes 2–3 revision rounds.)_`;
+
+      window.open(`https://wa.me/${phone}?text=${msg}`, '_blank');
+    }
+
+    // =========================================================================
+    // PORTFOLIO UPLOAD (GOOGLE DRIVE) & PACKAGE PRICE MANAGEMENT
+    // =========================================================================
+    async function addPortfolioWork(e) {
+      e.preventDefault();
+      const btn = document.getElementById('prtSubmitBtn');
+      btn.textContent = 'Uploading...';
+      btn.disabled = true;
+
+      const title = document.getElementById('prtTitle').value.trim();
+      const category = document.getElementById('prtCategory').value;
+      const desc = document.getElementById('prtDesc').value.trim();
+      const fileInput = document.getElementById('prtFile');
+      let imageUrl = document.getElementById('prtUrl').value.trim();
+      let base64Data = null, mimeType = null, fileName = null;
+
+      if (fileInput.files && fileInput.files[0]) {
+        const file = fileInput.files[0];
+        mimeType = file.type;
+        fileName = file.name;
+        base64Data = await new Promise((resolve) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result.split(',')[1]);
+          reader.readAsDataURL(file);
+        });
+        imageUrl = URL.createObjectURL(file);
+      }
+
+      if (!imageUrl) {
+        btn.textContent = 'Publish to Portfolio';
+        btn.disabled = false;
+        return showToast('Please upload an image or enter an image URL.', 'error');
+      }
+
+      const newItem = {
+        ID: 'PRT-' + Math.floor(100 + Math.random() * 900),
+        Title: title, Category: category, Description: desc, Image_URL: imageUrl
+      };
+
+      const cloudRes = await postToGoogleSheets({
+        action: 'uploadPortfolio',
+        item: { ...newItem, base64Data, mimeType, fileName }
+      });
+
+      if (cloudRes && cloudRes.driveUrl) {
+        newItem.Image_URL = cloudRes.driveUrl;
+      }
+
+      appState.portfolio.unshift(newItem);
+      renderAdminPortfolio();
+      renderPublicSite();
+      e.target.reset();
+      btn.textContent = 'Publish to Portfolio';
+      btn.disabled = false;
+      showToast('Portfolio design published under ' + category + '!', 'success');
+    }
+
+    function renderAdminPortfolio() {
+      document.getElementById('adminPortfolioList').innerHTML = appState.portfolio.map(p => `
+        <div class="bg-slate-950/70 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+          <img src="${p.Image_URL}" class="w-full h-36 object-cover">
+          <div class="p-3 flex items-center justify-between gap-2">
+            <div>
+              <div class="text-xs font-bold text-white">${p.Title}</div>
+              <div class="text-[11px] text-amber-400">${p.Category}</div>
+            </div>
+            <button onclick="deletePortfolioItem('${p.ID}')" class="px-2.5 py-1 rounded-lg bg-rose-950 text-rose-400 text-xs font-bold">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    async function deletePortfolioItem(id) {
+      appState.portfolio = appState.portfolio.filter(p => p.ID !== id);
+      renderAdminPortfolio();
+      renderPublicSite();
+      showToast('Portfolio item removed.', 'info');
+      await postToGoogleSheets({ action: 'deletePortfolio', id });
+    }
+
+    function renderAdminPackages() {
+      document.getElementById('adminPackagesList').innerHTML = appState.packages.map((p, idx) => `
+        <div class="grid sm:grid-cols-12 gap-2 items-center bg-slate-950/60 p-3 rounded-2xl border border-slate-800">
+          <input type="text" value="${p.Name}" onchange="appState.packages[${idx}].Name = this.value; appState.packages[${idx}].Category = this.value;" class="sm:col-span-4 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white font-bold">
+          <select onchange="appState.packages[${idx}].PriceNote = this.value" class="sm:col-span-2 px-2 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-slate-300">
+            <option value="Fixed Rate" ${p.PriceNote !== 'Up From' ? 'selected' : ''}>Fixed Rate</option>
+            <option value="Up From" ${p.PriceNote === 'Up From' ? 'selected' : ''}>Up From</option>
+          </select>
+          <div class="sm:col-span-2 flex items-center gap-1">
+            <span class="text-xs text-slate-400">Rs.</span>
+            <input type="number" value="${p.Price}" onchange="appState.packages[${idx}].Price = Number(this.value)" class="w-full px-2.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-amber-400 font-extrabold">
+          </div>
+          <input type="text" value="${p.Description || ''}" onchange="appState.packages[${idx}].Description = this.value" class="sm:col-span-3 px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-slate-300">
+          <select onchange="appState.packages[${idx}].Active = this.value" class="sm:col-span-1 px-2 py-2 rounded-xl bg-slate-900 border border-slate-700 text-xs text-white">
+            <option value="Yes" ${p.Active !== 'No' ? 'selected' : ''}>On</option>
+            <option value="No" ${p.Active === 'No' ? 'selected' : ''}>Off</option>
+          </select>
+        </div>
+      `).join('');
+    }
+
+    function addNewPackage() {
+      const name = document.getElementById('newPkgName').value.trim();
+      const cat = document.getElementById('newPkgCat').value.trim() || name;
+      const price = Number(document.getElementById('newPkgPrice').value) || 0;
+      const desc = document.getElementById('newPkgDesc').value.trim();
+      if (!name || price <= 0) return showToast('Enter service name and price.', 'error');
+
+      appState.packages.push({
+        ID: 'PKG-' + String(appState.packages.length + 1).padStart(2, '0'),
+        Name: name, Category: cat, Price: price, PriceNote: desc.toLowerCase().includes('up from') ? 'Up From' : 'Fixed Rate',
+        Description: desc || 'Includes 2–3 revision rounds', Active: 'Yes'
+      });
+      document.getElementById('newPkgName').value = '';
+      document.getElementById('newPkgCat').value = '';
+      document.getElementById('newPkgPrice').value = '';
+      document.getElementById('newPkgDesc').value = '';
+      renderAdminPackages();
+      saveAllPackagesChanges();
+    }
+
+    async function saveAllPackagesChanges() {
+      renderPublicSite();
+      renderAdminDashboard();
+      showToast('All price list & category updates synced!', 'success');
+      await postToGoogleSheets({ action: 'savePackages', packages: appState.packages });
+    }
+
+    function renderCustomersAndReviews() {
+      document.getElementById('customersTableBody').innerHTML = appState.customers.map(c => {
+        let phone = String(c.WhatsApp || '').replace(/[^0-9]/g, '');
+        if (phone.startsWith('0')) phone = '94' + phone.slice(1);
+        return `
+          <tr>
+            <td class="py-2.5 font-semibold text-white">${c.Name}</td>
+            <td class="py-2.5 text-xs text-slate-400">${c.WhatsApp || '-'}</td>
+            <td class="py-2.5 text-xs text-slate-300">${c.Total_Orders}</td>
+            <td class="py-2.5 text-xs font-bold text-amber-400">LKR ${Number(c.Total_Spent).toLocaleString()}</td>
+            <td class="py-2.5 text-right">
+              ${phone ? `<a href="https://wa.me/${phone}" target="_blank" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-bold">WhatsApp</a>` : '-'}
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      document.getElementById('adminReviewsList').innerHTML = appState.reviews.map((r, idx) => `
+        <div class="p-3 rounded-xl bg-slate-950/70 border border-slate-800 flex justify-between items-start gap-2">
+          <div>
+            <div class="text-xs font-bold text-white">${r.Client_Name} <span class="text-amber-400">(${r.Rating}★)</span></div>
+            <p class="text-xs text-slate-400 mt-1">${r.Comment}</p>
+          </div>
+          <button onclick="toggleReviewVisibility(${idx})" class="px-2.5 py-1 rounded-lg text-xs font-bold ${r.Visible !== 'No' ? 'bg-emerald-950 text-emerald-400' : 'bg-slate-800 text-slate-400'}">
+            ${r.Visible !== 'No' ? 'Visible' : 'Hidden'}
+          </button>
+        </div>
+      `).join('');
+    }
+
+    async function toggleReviewVisibility(idx) {
+      appState.reviews[idx].Visible = appState.reviews[idx].Visible === 'No' ? 'Yes' : 'No';
+      renderCustomersAndReviews();
+      renderPublicReviews();
+      await postToGoogleSheets({ action: 'saveReviews', reviews: appState.reviews });
+    }
+
+    function saveScriptUrlSetting() {
+      const url = document.getElementById('settingsScriptUrl').value.trim();
+      appState.scriptUrl = url;
+      localStorage.setItem('cc_script_url', url);
+      syncFromGoogleSheets();
+    }
+
+    async function changeAdminPin() {
+      const newPin = document.getElementById('newAdminPinInput').value.trim();
+      if (newPin.length < 4) return showToast('PIN must be at least 4 characters.', 'error');
+      appState.adminPin = newPin;
+      localStorage.setItem('cc_admin_pin', newPin);
+      document.getElementById('newAdminPinInput').value = '';
+      showToast('Admin PIN updated & synced to Google Sheets!', 'success');
+      await postToGoogleSheets({ action: 'updateSettings', key: 'Admin_PIN', value: newPin });
+    }
+
+    async function saveFooterNote() {
+      const note = document.getElementById('invoiceFooterInput').value.trim();
+      appState.footerNote = note;
+      localStorage.setItem('cc_footer_note', note);
+      showToast('Invoice footer saved!', 'success');
+      await postToGoogleSheets({ action: 'updateSettings', key: 'Invoice_Footer', value: note });
+    }
+
+    function renderAll() {
+      renderPublicSite();
+      if (isAdminUnlocked) renderAdminDashboard();
+    }
+
+    // Initialize on load
+    renderAll();
+    syncFromGoogleSheets();
+  </script>
+</body>
+</html>
